@@ -17,4 +17,4 @@
 
 ![Tools — Python, FastAPI, TypeScript, React, Next.js, SQL, C++, Qt](tools.svg)
 
-![GitHub contributions across the last 365 days](activity.svg?v=orbit)
+![GitHub contributions across the last 365 days](activity.svg?v=city365)
