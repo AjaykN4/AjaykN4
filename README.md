@@ -1,4 +1,4 @@
-![Ajaya Kumar Naik — Computer Science undergraduate focused on machine learning and software engineering](dashboard.svg)
+![Ajaya Kumar Naik — Computer Science undergraduate focused on machine learning and software engineering](dashboard.svg?v=2)
 
 [LinkedIn](https://www.linkedin.com/in/ajay-knaik71/) · [All repositories](https://github.com/AjaykN4?tab=repositories)
 
@@ -15,7 +15,7 @@ A mobile food diary that puts meal history, goals and trend charts together so p
 **[Quiz System](https://github.com/AjaykN4/Quiz-System-)** · C++, Qt  
 Three consecutive correct answers raise the difficulty. Three misses lower it, so learners can adjust their practice without starting a new quiz.
 
-![Monthly activity over twelve calendar months, including the current month](activity.svg)
+![Monthly activity over twelve calendar months, including the current month](activity.svg?v=2)
 
 ### Skills
 
